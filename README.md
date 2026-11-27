@@ -81,6 +81,8 @@ Forecasts are simple comparison models (naive last month and linear trend), sele
 
 ## Reproducible demo run: measured outcome
 
+See [measured demo results](docs/measured_demo_results.md) for source row counts, schedule row counts, control findings, forecast evaluation, and scenario comparisons with interpretation.
+
 The documented run used the seeded, generated dataset and the full pipeline. It completed with status **REVIEW** because the generator deliberately injects control exceptions for demonstration:
 
 | Dataset / measure | Observed value |
