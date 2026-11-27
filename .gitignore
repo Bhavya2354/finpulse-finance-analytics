@@ -1,0 +1,55 @@
+﻿# Local secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Python environments, caches, builds
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Local finance source data and scenario inputs; retain empty folder markers only
+/data/raw/*
+!/data/raw/.gitkeep
+/data/incoming/*
+!/data/incoming/.gitkeep
+/data/scenario_lab/*
+!/data/scenario_lab/.gitkeep
+/data/whatif/*
+!/data/whatif/.gitkeep
+*.csv
+!requirements.txt
+
+# Generated reports, workbooks, local databases, logs, temp files
+/output/*
+!/output/.gitkeep
+*.duckdb
+*.duckdb.wal
+*.xlsx
+*.log
+*.tmp
+*.bak
+
+# Test inputs/results and local test scripts. Project source scripts remain included.
+tests/
+test_outputs/
+test_results/
+test_*.py
+*_test.py
+
+# Editor/OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
